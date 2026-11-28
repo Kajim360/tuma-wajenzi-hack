@@ -1,0 +1,20 @@
+{
+  "name": "tuma",
+  "version": "1.0.0",
+  "description": "Tuma: send, request and receive money with a wallet address, a phone number or a link. Cash in and out with M-Pesa and Airtel Money. Built for Wajenzi Hack 2.0 on PrimeCloud.",
+  "main": "server/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/seed.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4"
+  }
+}

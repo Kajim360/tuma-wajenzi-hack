@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 380" role="img" aria-label="A phone sending money as a link to M-Pesa, Airtel Money and wallets abroad">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12A383"/><stop offset="1" stop-color="#0B4F43"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C6F432" stop-opacity=".55"/><stop offset="1" stop-color="#C6F432" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0B1F33" flood-opacity=".18"/></filter>
+  </defs>
+  <circle cx="210" cy="195" r="160" fill="url(#glow)"/>
+  <circle cx="210" cy="195" r="118" fill="none" stroke="#0E7C66" stroke-opacity=".18" stroke-dasharray="4 8"/>
+  <!-- phone -->
+  <g filter="url(#sh)">
+    <rect x="140" y="40" width="140" height="280" rx="26" fill="#0B1F33"/>
+    <rect x="149" y="52" width="122" height="256" rx="19" fill="#F4F7F5"/>
+    <rect x="186" y="58" width="48" height="8" rx="4" fill="#0B1F33"/>
+    <rect x="160" y="80" width="100" height="62" rx="12" fill="url(#card)"/>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="9" fill="#CDEBE3">Balance</text>
+    <text x="170" y="124" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">KSh 16,125</text>
+    <g font-family="Arial, sans-serif" font-size="7" fill="#0B1F33" text-anchor="middle">
+      <circle cx="176" cy="166" r="12" fill="#DDF6EE"/><path d="M171 166h10m-4-4 4 4-4 4" stroke="#0E7C66" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="176" y="188">Send</text>
+      <circle cx="210" cy="166" r="12" fill="#F1FCD0"/><path d="M205 166h10m-6-4-4 4 4 4" stroke="#6B8A00" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="210" y="188">Request</text>
+      <circle cx="244" cy="166" r="12" fill="#FFE9DD"/><path d="M240 168a3 3 0 0 1 0-4l2-2a3 3 0 0 1 4 4m-2 2a3 3 0 0 0 0 4" stroke="#D2591B" stroke-width="2" fill="none" stroke-linecap="round"/><text x="244" y="188">Link</text>
+    </g>
+    <rect x="160" y="202" width="100" height="22" rx="7" fill="#fff"/>
+    <circle cx="171" cy="213" r="6" fill="#00A651"/><rect x="181" y="209" width="44" height="4" rx="2" fill="#0B1F33" opacity=".7"/><rect x="181" y="215" width="28" height="3" rx="1.5" fill="#5B6B7A" opacity=".5"/><text x="254" y="216" font-family="Arial" font-size="7" font-weight="700" fill="#0E7C66" text-anchor="end">+500</text>
+    <rect x="160" y="230" width="100" height="22" rx="7" fill="#fff"/>
+    <circle cx="171" cy="241" r="6" fill="#E40000"/><rect x="181" y="237" width="38" height="4" rx="2" fill="#0B1F33" opacity=".7"/><rect x="181" y="243" width="24" height="3" rx="1.5" fill="#5B6B7A" opacity=".5"/><text x="254" y="244" font-family="Arial" font-size="7" font-weight="700" fill="#0B1F33" text-anchor="end">-1,200</text>
+    <rect x="160" y="258" width="100" height="22" rx="7" fill="#fff"/>
+    <circle cx="171" cy="269" r="6" fill="#4C6FFF"/><rect x="181" y="265" width="40" height="4" rx="2" fill="#0B1F33" opacity=".7"/><rect x="181" y="271" width="30" height="3" rx="1.5" fill="#5B6B7A" opacity=".5"/><text x="254" y="272" font-family="Arial" font-size="7" font-weight="700" fill="#0E7C66" text-anchor="end">+£20</text>
+  </g>
+  <!-- flying link card -->
+  <g filter="url(#sh)" transform="rotate(-8 330 92)">
+    <rect x="282" y="66" width="112" height="54" rx="14" fill="#fff"/>
+    <circle cx="303" cy="93" r="12" fill="#C6F432"/>
+    <path d="M298 95a3.5 3.5 0 0 1 0-5l2.5-2.5a3.5 3.5 0 0 1 5 5M308 91a3.5 3.5 0 0 1 0 5l-2.5 2.5a3.5 3.5 0 0 1-5-5" stroke="#0B1F33" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <text x="322" y="89" font-family="Arial, sans-serif" font-size="9" fill="#5B6B7A">Cash link</text>
+    <text x="322" y="104" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#0B1F33">KSh 1,000</text>
+  </g>
+  <path d="M280 120c30 10 40 40 30 70" stroke="#0E7C66" stroke-width="2" stroke-dasharray="3 6" fill="none" stroke-linecap="round"/>
+  <!-- M-Pesa badge -->
+  <g filter="url(#sh)">
+    <rect x="22" y="110" width="104" height="44" rx="22" fill="#fff"/>
+    <circle cx="44" cy="132" r="13" fill="#00A651"/><text x="44" y="136" font-family="Arial" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">M</text>
+    <text x="64" y="136" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#0B1F33">M-Pesa</text>
+  </g>
+  <!-- Airtel badge -->
+  <g filter="url(#sh)">
+    <rect x="12" y="232" width="118" height="44" rx="22" fill="#fff"/>
+    <circle cx="34" cy="254" r="13" fill="#E40000"/><text x="34" y="258" font-family="Arial" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">a</text>
+    <text x="54" y="258" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#0B1F33">Airtel Money</text>
+  </g>
+  <path d="M126 140c12 0 14 10 14 18M130 250c6 0 10-6 10-14" stroke="#0E7C66" stroke-width="2" stroke-dasharray="3 6" fill="none" stroke-linecap="round"/>
+  <!-- globe badge -->
+  <g filter="url(#sh)">
+    <rect x="296" y="236" width="104" height="44" rx="22" fill="#0B1F33"/>
+    <circle cx="318" cy="258" r="12" fill="none" stroke="#C6F432" stroke-width="2"/>
+    <path d="M306 258h24M318 246c-6 7-6 17 0 24M318 246c6 7 6 17 0 24" stroke="#C6F432" stroke-width="1.6" fill="none"/>
+    <text x="337" y="262" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#fff">Abroad</text>
+  </g>
+  <path d="M296 252c-8-2-12-10-12-18" stroke="#0E7C66" stroke-width="2" stroke-dasharray="3 6" fill="none" stroke-linecap="round"/>
+  <!-- coins -->
+  <g>
+    <circle cx="96" cy="58" r="16" fill="#C6F432"/><circle cx="96" cy="58" r="11" fill="none" stroke="#6B8A00" stroke-width="2"/><text x="96" y="62" font-family="Arial" font-size="11" font-weight="700" fill="#4A6000" text-anchor="middle">$</text>
+    <circle cx="352" cy="330" r="12" fill="#C6F432"/><circle cx="352" cy="330" r="8" fill="none" stroke="#6B8A00" stroke-width="1.6"/>
+    <circle cx="70" cy="320" r="8" fill="#12A383" opacity=".5"/>
+    <circle cx="372" cy="180" r="6" fill="#12A383" opacity=".5"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="A gift box full of money">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12A383"/><stop offset="1" stop-color="#0B4F43"/></linearGradient>
+  </defs>
+  <circle cx="120" cy="110" r="84" fill="#C6F432" opacity=".35"/>
+  <g stroke="#C6F432" stroke-width="3" stroke-linecap="round">
+    <path d="M40 40l10 10M200 40l-10 10M120 14v14M28 110h14M212 110h-14"/>
+  </g>
+  <rect x="76" y="44" width="40" height="26" rx="4" fill="#DDF6EE" stroke="#0E7C66" stroke-width="2" transform="rotate(-14 96 57)"/>
+  <rect x="124" y="40" width="40" height="26" rx="4" fill="#F1FCD0" stroke="#6B8A00" stroke-width="2" transform="rotate(12 144 53)"/>
+  <rect x="62" y="96" width="116" height="84" rx="10" fill="url(#b)"/>
+  <rect x="54" y="78" width="132" height="26" rx="8" fill="#0E7C66"/>
+  <rect x="112" y="78" width="16" height="102" fill="#C6F432"/>
+  <path d="M120 78c-10-20-34-22-34-8 0 10 20 10 34 8zM120 78c10-20 34-22 34-8 0 10-20 10-34 8z" fill="none" stroke="#C6F432" stroke-width="5" stroke-linejoin="round"/>
+</svg>
